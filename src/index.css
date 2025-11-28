@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+
+  --color-fridge-bg: #F4FAFF;
+  --color-fridge-dark: #0A3456;
+  --color-fridge-primary: #005C9A;
+  
+ 
+  --color-fridge-red: #FFE5E5;
+  --color-fridge-redText: #D32F2F;
+  --color-fridge-yellow: #FFF8C5;
+  --color-fridge-yellowText: #856404;
+  --color-fridge-green: #DCFCE7;
+  --color-fridge-greenText: #166534;
+}
+
+
+body {
+  background-color: var(--color-fridge-bg);
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+}
